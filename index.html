@@ -1,11 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Kita</title>
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        .merah {
+            color: red;
+            animation: animasi 1s reverse infinite;
+            font-size: 10rem;
+        }
+        .img-header {
+            
+        }
+        @keyframes animasi {
+            0% {
+                color: red;
+            }
+            100% {
+                color: blue;
+            }
+        }
+    </style>
 </head>
 <body>
-    
+    <h1 class="merah">Menu Warung Kita</h1>
+    <img height="200" src="../foto-resto.jpg" alt="foto_resto" class="img-header">
+    <p>Sebelum melakukan pemesanan <b>harap dibaca dengan baik</b> atau dinyatakan ke <i>waiters</i>.</p>
+    <ol>
+        <li>Makanan
+            <ul>
+                <li type="circle">Gule Iga Sapi</li>
+                <li type="circle">Nasi Goreng Gila</li>
+                <li type="circle">Nasi Bakar Komplit</li>
+            </ul>
+        </li>
+        <li>Minuman
+            <ul>
+                <li>Lemon Teh</li>
+                <li>Jua Alpukat</li>
+            </ul>
+        </li>
+    </ol>
+    <h2>Menu cafe Kita Lengkap <a href="menu.html">Download</a></h2>
 </body>
 </html>
